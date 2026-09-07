@@ -61,4 +61,6 @@ Total number of modes = V^2 / 2 = 4.91^2 / 2
 
 ---
 ## Tabulation
+<img width="1600" height="1295" alt="image" src="https://github.com/user-attachments/assets/7a8b933c-1cfc-4c1e-9490-322f5a9cc2cc" />
+
 ## Result
